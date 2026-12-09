@@ -20,6 +20,8 @@ Otherwise, it considers the soil wet and switches the relay OFF.
 ## Software Used
 - Arduino C++
 - Wokwi Simulator
+- ## Wokwi Simulation
+[Click here to view the project](https://wokwi.com/projects/482969751723755521)
 
 ## Note
 This is a simulation project. A real soil moisture sensor is required for physical implementation.
